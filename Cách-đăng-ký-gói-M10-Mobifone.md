@@ -1,4 +1,4 @@
-Giới thiệu về [Gói M1o của Mobifone](http://dichvudidong.vn/dang-ky-goi-m10-mobifone-3g.html):
+Giới thiệu về [Gói M10 của Mobifone](http://dichvudidong.vn/dang-ky-goi-m10-mobifone-3g.html):
 
 - Chi với 10.000đ/tháng  bạn sử dung đến 50MB.
 
